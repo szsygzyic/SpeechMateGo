@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeechMateGo | Empowering Autism Therapy</title>
+    <style>
+        :root {
+            --primary-blue: #88d1e0; /* Matches the translucent PLA shell color */
+            --dark-blue: #2c3e50;
+            --accent-blue: #00bcd4;
+            --bg-light: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--dark-blue);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-blue);
+            text-decoration: none;
+        }
+
+        nav a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: var(--dark-blue);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--accent-blue); }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 100px 5%;
+            background: linear-gradient(135deg, #f0fafd 0%, #ffffff 100%);
+            gap: 40px;
+        }
+
+        .hero-text { flex: 1; }
+        .hero-text h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 1.5rem; }
+        .hero-text p { font-size: 1.25rem; color: #546e7a; margin-bottom: 2rem; max-width: 600px; }
+
+        .hero-image { flex: 1; text-align: center; }
+        .hero-image img { 
+            max-width: 100%; 
+            border-radius: 20px; 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Stats Bar */
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 5%;
+            background: var(--dark-blue);
+            color: white;
+            text-align: center;
+        }
+        .stat-item h3 { font-size: 2rem; margin: 0; color: var(--primary-blue); }
+
+        /* Sections */
+        section { padding: 80px 5%; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+
+        /* Story Section */
+        .story-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        /* Product Model Grid */
+        .model-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+        .model-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .model-card img { width: 100%; height: 400px; object-fit: cover; }
+        .model-card-info { padding: 30px; }
+
+        /* Features */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .feature-box {
+            background: var(--bg-light);
+            padding: 40px;
+            border-radius: 15px;
+            border-bottom: 4px solid var(--primary-blue);
+        }
+
+        footer {
+            background: #f8f9fa;
+            padding: 40px 5%;
+            text-align: center;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 968px) {
+            .hero, .story-content, .model-grid, .feature-grid { grid-template-columns: 1fr; flex-direction: column; }
+            .hero-text h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">语伴达 | SpeechMateGo</a>
+        <nav>
+            <a href="#story">Our Story</a>
+            <a href="#innovation">Innovation</a>
+            <a href="#features">Features</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Your Companion for Language Development</h1>
+            <p>SpeechMateGo is a sensory-adaptive intervention robot designed to address scarce professional resources and high therapy costs for autistic children[cite: 2, 3].</p>
+            <a href="#innovation" style="display:inline-block; background:var(--accent-blue); color:white; padding:15px 35px; border-radius:30px; text-decoration:none; font-weight:600;">Explore the Technology</a>
+        </div>
+        <div class="hero-image">
+            <img src="hero-robot.png" alt="SpeechMateGo Assembled Robot">
+        </div>
+    </section>
+
+    <div class="stats">
+        <div class="stat-item">
+            <h3>+30%</h3>
+            <p>Active Communication [cite: 46]</p>
+        </div>
+        <div class="stat-item">
+            <h3>-70%</h3>
+            <p>Reduction in Monthly Costs [cite: 47]</p>
+        </div>
+        <div class="stat-item">
+            <h3>1/44</h3>
+            <p>Incidence Rate Addressed [cite: 16]</p>
+        </div>
+    </div>
+
+    <section id="story">
+        <div class="story-content">
+            <div>
+                <h2>Mission-Driven Innovation</h2>
+                <p>Our team formed from shared empathy for the social integration struggles of autistic children[cite: 8]. We integrate sensory-adaptive hardware with personalized software to create a low-stimulation, effective learning environment[cite: 3].</p>
+                <p>By bridging the gap between clinical settings and home life, SpeechMateGo ensures consistent, professional-grade intervention is accessible to every family[cite: 39, 48].</p>
+            </div>
+            <div style="background:var(--primary-blue); padding:40px; border-radius:20px; color:var(--dark-blue);">
+                <h3 style="margin-top:0;">Why SpeechMateGo?</h3>
+                <ul style="padding-left:20px;">
+                    <li><strong>Evidence-Based:</strong> Developed by specialists in special education and rehabilitation[cite: 9, 10].</li>
+                    <li><strong>Adaptive:</strong> Dynamically adjusts difficulty based on real-time performance[cite: 37].</li>
+                    <li><strong>Inclusive:</strong> Narrowing the urban-rural gap in rehabilitation resources[cite: 6].</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="innovation" style="background:white;">
+        <div class="section-header">
+            <h2>Hardware Innovation</h2>
+            <p>Seamlessly blending safety with advanced robotics.</p>
+        </div>
+        <div class="model-grid">
+            <div class="model-card">
+                <img src="exterior-shell.png" alt="PLA Exterior Shells">
+                <div class="model-card-info">
+                    <h3>Sensory-Friendly Design</h3>
+                    <p>Hardware employs a rounded, streamlined design using eco-friendly 3D-printed PLA materials, ensuring safety, durability, and low sensory stimulation[cite: 28].</p>
+                </div>
+            </div>
+            <div class="model-card">
+                <img src="hardware-core.png" alt="Internal Hardware Chassis">
+                <div class="model-card-info">
+                    <h3>The Robotic Core</h3>
+                    <p>Features directional wheels for mobility in daily scenarios and an optimized speech recognition system to better identify unclear pronunciations[cite: 29, 38].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="section-header">
+            <h2>Designed for Progression</h2>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-box">
+                <h3>Graded Training</h3>
+                <p>Spans three levels: Basic (imitation), Intermediate (WH-questions), and Advanced (interactive dialogue)[cite: 32].</p>
+            </div>
+            <div class="feature-box">
+                <h3>Sensory-Sensitive</h3>
+                <p>A specialized mode that reduces non-essential stimuli to prevent sensory overload during therapy[cite: 31, 54].</p>
+            </div>
+            <div class="feature-box">
+                <h3>VTS Integration</h3>
+                <p>Utilizes Visual Thinking Strategies and picture-guided expression to enhance vocabulary comprehension[cite: 33].</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>语伴达 | SpeechMateGo</strong></p>
+        <p>&copy; 2025. Empowering children through sensory-adaptive AI technology.</p>
+    </footer>
+
+</body>
+</html>
